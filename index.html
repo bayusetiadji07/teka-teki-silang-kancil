@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no">
 <title>Teka-Teki Silang Kancil</title>
 <meta name="description" content="Game edukasi teka-teki silang untuk TK, SD, SMP, SMA, dan Umum bersama si Kancil.">
+<meta name="author" content="pakbay07">
 <meta name="theme-color" content="#F0B23E">
 <link rel="manifest" href="/manifest.json">
 <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
@@ -99,6 +100,7 @@ button:focus-visible, .kotak:focus-visible, [tabindex]:focus-visible{outline:3px
 .btn-cara{ background:linear-gradient(135deg,#4FC3DD,var(--langit)); }
 .btn-prestasi{ background:linear-gradient(135deg,#F6C665,var(--matahari)); color:var(--tinta); }
 .btn-pengaturan{ background:linear-gradient(135deg,#5FC090,var(--daun)); }
+.btn-tentang{ background:linear-gradient(135deg,#9B8ACF,var(--batik)); }
 
 .baris-mini{ display:flex; gap:12px; justify-content:center; margin-top:4px; }
 .btn-mini{
@@ -308,6 +310,7 @@ button:focus-visible, .kotak:focus-visible, [tabindex]:focus-visible{outline:3px
     <button class="btn-menu btn-cara" id="btn-cara">📖 Cara Bermain</button>
     <button class="btn-menu btn-prestasi" id="btn-prestasi">🏆 Prestasi</button>
     <button class="btn-menu btn-pengaturan" id="btn-pengaturan">⚙ Pengaturan</button>
+    <button class="btn-menu btn-tentang" id="btn-tentang">ℹ️ Tentang</button>
   </div>
   <div class="baris-mini">
     <button class="btn-mini" id="btn-musik-mini" title="Musik">🎵</button>
@@ -393,6 +396,39 @@ button:focus-visible, .kotak:focus-visible, [tabindex]:focus-visible{outline:3px
         <input type="text" id="input-nama-pemain" class="input-nama" placeholder="Tulis namamu..." maxlength="24">
       </div>
       <button class="btn-modal" style="background:linear-gradient(135deg,#F28A79,var(--karang)); box-shadow:var(--shadow-tombol); margin-top:18px; width:100%;" id="btn-reset">🗑 Reset Semua Progres</button>
+    </div>
+  </div>
+</div>
+
+<!-- =====================================================
+     LAYAR TENTANG
+     ===================================================== -->
+<div class="layar" id="layar-tentang">
+  <div class="kartu">
+    <button class="btn-kembali" data-kembali="layar-menu">←</button>
+    <h2 class="judul-layar">ℹ️ Tentang</h2>
+    <div class="isi-teks" style="text-align:center;">
+      <div style="font-size:64px; margin:10px 0;">🦌</div>
+      <h3 style="color:var(--karang-tua); margin:10px 0;">Teka-Teki Silang Kancil</h3>
+      <p style="color:var(--abu); margin:6px 0;">Game Edukasi Interaktif</p>
+      <hr style="border:none; border-top:1px solid var(--kaca-tepi); margin:20px 0;">
+      <div style="text-align:left;">
+        <p><strong>👤 Pembuat:</strong> <span style="color:var(--daun-tua); font-weight:700;">pakbay07</span></p>
+        <p><strong>📖 Deskripsi:</strong></p>
+        <p style="font-size:0.9rem; color:var(--abu);">Game teka-teki silang edukasi yang dirancang untuk anak-anak dari tingkat TK hingga Umum. Jelajahi berbagai topik pengetahuan bersama si Kancil!</p>
+        <p><strong>🎯 Fitur:</strong></p>
+        <ul style="font-size:0.9rem; color:var(--abu); padding-left:20px;">
+          <li>30+ tema pelajaran menarik</li>
+          <li>5 jenjang: TK, SD, SMP, SMA, Umum</li>
+          <li>Sistem bintang & skor</li>
+          <li>Sertifikat pencapaian</li>
+          <li>Fitur bantuan (hint)</li>
+          <li>Musik & efek suara</li>
+        </ul>
+        <p><strong>🛠 Teknologi:</strong></p>
+        <p style="font-size:0.85rem; color:var(--abu);">HTML5 • CSS3 • JavaScript • Web Audio API</p>
+      </div>
+      <p style="margin-top:20px; font-size:0.8rem; color:var(--abu);">© 2024 oleh pakbay07</p>
     </div>
   </div>
 </div>
@@ -2600,6 +2636,7 @@ document.getElementById("btn-main").addEventListener("click", ()=>{
 document.getElementById("btn-cara").addEventListener("click", ()=>{ AudioEngine.klik(); tampilkanLayar("layar-cara"); });
 document.getElementById("btn-prestasi").addEventListener("click", ()=>{ AudioEngine.klik(); renderPrestasi(); tampilkanLayar("layar-prestasi"); });
 document.getElementById("btn-pengaturan").addEventListener("click", ()=>{ AudioEngine.klik(); renderPengaturan(); tampilkanLayar("layar-pengaturan"); });
+document.getElementById("btn-tentang").addEventListener("click", ()=>{ AudioEngine.klik(); tampilkanLayar("layar-tentang"); });
 
 document.getElementById("btn-keluar-main").addEventListener("click", ()=>{
   AudioEngine.klik();

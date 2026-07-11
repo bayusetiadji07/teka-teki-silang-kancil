@@ -2,6 +2,7 @@
   "name": "Teka-Teki Silang Kancil",
   "short_name": "TTS Kancil",
   "description": "Game edukasi teka-teki silang untuk TK, SD, SMP, SMA, dan Umum bersama si Kancil.",
+  "author": "pakbay07",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
